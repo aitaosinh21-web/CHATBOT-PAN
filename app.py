@@ -14,10 +14,10 @@ import streamlit as st
 from google import genai
 
 # ============================ CÀI ĐẶT (sinh viên sửa ở đây) ============================
-TEN_CONG_TY = "StrideFit"
-TEN_BOT = "Stridey"
+TEN_CONG_TY = "PAN VN"
+TEN_BOT = "PAN VN"
 TRANG_THAI = "Trợ lý AI · trả lời trong vài giây"
-LOI_CHAO = "Chào bạn, mình là Stridey, trợ lý AI của StrideFit. Mình giải đáp về đặt hàng, giao hàng, đổi trả và bảo hành."
+LOI_CHAO = "Chào bạn, mình là PAN, trợ lý AI của PAN. Mình giải đáp về đặt hàng, giao hàng, đổi trả và bảo hành."
 CAU_HOI_GOI_Y = [
     "Mình có bao lâu để trả hàng?",
     "Phí giao hàng bao nhiêu?",
